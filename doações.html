@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doações — Eco.Solidario.com</title>
+
+  <style>
+    html, body{
+  margin:0;
+  padding:0;
+  min-height:100%;
+}
+
+body{
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("preto.jpg") center / cover no-repeat;
+
+  color: var(--texto);
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x:hidden;
+}
+
+    :root{
+      --verde:#16a34a;
+      --verde-claro:#dcfce7;
+      --azul:#0ea5e9;
+      --amarelo:#fde047;
+      --bg:#f0fdf4;
+      --card:#ffffff;
+      --texto:#064e3b;
+      --cinza:#475569;
+      --radius:18px;
+      --shadow:0 10px 25px rgba(0,0,0,.08);
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body{
+      margin:0;
+      color:var(--texto);
+    }
+
+    .container{max-width:1100px;margin:auto;padding:32px}
+
+    header{
+      background:linear-gradient(135deg,var(--verde),var(--azul));
+      color:#fff;padding:32px;border-radius:var(--radius);
+      box-shadow:var(--shadow);text-align:center
+    }
+
+    header h1{font-size:42px;margin-bottom:10px}
+    header p{font-size:20px;opacity:.95}
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:24px;margin-top:40px
+    }
+
+    .card{
+      background:var(--card);
+      padding:28px;border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      border-top:8px solid var(--verde)
+    }
+
+    .card h2{font-size:28px;color:#047857;margin-top:0}
+    .card p, .card li{font-size:18px;color:var(--cinza);line-height:1.7}
+
+    ul{padding-left:20px}
+
+    .btn{
+      display:inline-block;margin-top:16px;
+      padding:14px 22px;border-radius:12px;
+      background:var(--verde);color:#fff;
+      text-decoration:none;font-size:18px;font-weight:700
+    }
+
+    .btn:hover{background:#15803d}
+
+    .pix{
+      margin-top:40px;padding:36px;text-align:center;
+      background:linear-gradient(135deg,var(--verde-claro),#ecfeff);
+      border-radius:var(--radius);box-shadow:var(--shadow)
+    }
+
+    .pix h2{font-size:32px;color:#065f46}
+    .pix code{
+      display:block;margin:16px auto;
+      padding:16px;font-size:20px;
+      background:#fff;border-radius:12px;
+      box-shadow:var(--shadow);max-width:500px
+    }
+
+    footer{
+      margin-top:48px;text-align:center;
+      font-size:16px;color:var(--cinza)
+    }
+
+    @media(max-width:600px){
+      header h1{font-size:32px}
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <h1>💚 Faça uma Doação</h1>
+    <p>Sua contribuição transforma vidas e ajuda a cuidar do planeta</p>
+  </header>
+
+  <section class="cards">
+
+    <div class="card">
+      <h2>🥫 Doação de Alimentos</h2>
+      <p>
+        Aceitamos alimentos não perecíveis para apoiar famílias em situação de vulnerabilidade social.
+      </p>
+      <ul>
+        <li>Arroz, feijão, macarrão</li>
+        <li>Óleo, açúcar, café</li>
+        <li>Leite em pó</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>👕 Doação de Roupas</h2>
+      <p>
+        Roupas em bom estado ajudam pessoas a enfrentar o frio e recuperar a dignidade.
+      </p>
+      <ul>
+        <li>Roupas adultas e infantis</li>
+        <li>Calçados</li>
+        <li>Cobertores</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>♻️ Doação Sustentável</h2>
+      <p>
+        Materiais reutilizáveis e recicláveis são transformados em oportunidades para comunidades.
+      </p>
+      <ul>
+        <li>Móveis usados</li>
+        <li>Utensílios domésticos</li>
+        <li>Materiais recicláveis</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <section class="pix">
+    <h2>💸 Doação Financeira (PIX)</h2>
+    <p>Sua doação financeira apoia diretamente nossos projetos sociais e ambientais.</p>
+    <code>eco.solidario@gmail.com</code>
+    <p><strong>Chave PIX (exemplo)</strong></p>
+    <a class="btn" href="apoio.html">Quero Ajudar Agora</a>
+  </section>
+
+  <footer>
+    © Eco.Solidario.com — Toda ajuda faz a diferença 🌍<br>
+    <strong>Solidariedade que gera impacto</strong>
+  </footer>
+  
+</div>
+</body>
+</html>

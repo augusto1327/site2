@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plante Árvores | Eco.Solidario.com</title>
+
+<style>
+:root{
+  --verde:#16a34a;
+  --verde-escuro:#064e3b;
+  --verde-suave:#dcfce7;
+  --amarelo:#fde047;
+  --texto:#064e3b;
+  --radius:28px;
+  --shadow:0 15px 40px rgba(0,0,0,.2);
+  font-family:'Segoe UI', Tahoma, sans-serif;
+}
+
+*{box-sizing:border-box}
+
+body{
+  margin:0;
+  background:linear-gradient(180deg,#f0fdf4,#ecfff1);
+  color:var(--texto);
+  overflow-x: hidden;
+}
+
+/* ANIMAÇÕES */
+@keyframes fadeUp{
+  from{opacity:0;transform:translateY(40px)}
+  to{opacity:1;transform:translateY(0)}
+}
+
+/* HEADER */
+header{
+  margin:15px; /* Reduzido para celular */
+  padding:20px;
+  background:linear-gradient(135deg,#16a34a,#22c55e);
+  color:#fff;
+  border-radius:20px;
+  display:flex;
+  flex-direction: column; /* Empilhado no mobile */
+  gap: 15px;
+  align-items:center;
+  box-shadow:var(--shadow);
+  text-align: center;
+}
+
+header h2{ font-size:22px; margin:0; }
+
+header nav { display: flex; gap: 15px; }
+
+header nav a{
+  color:#fff;
+  text-decoration:none;
+  font-weight:700;
+  font-size:16px;
+}
+
+/* HERO */
+.hero{
+  margin:15px; /* Margem menor no mobile */
+  padding:100px 20px; /* Reduzido o padding vertical */
+  text-align:center;
+  background:
+    linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+    url("onca.jpg") center/cover no-repeat;
+  background-attachment: scroll; /* Scroll é melhor para performance mobile */
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  animation:fadeUp 1.2s ease;
+}
+
+.hero h1{
+  font-size: 2.2rem;
+  color:#ecfff1;
+  margin-bottom:20px;
+  text-shadow:2px 2px 10px rgba(0,0,0,0.7);
+  line-height: 1.1;
+}
+
+.hero p{
+  font-size:1.1rem;
+  max-width:900px;
+  margin:0 auto;
+  color:#f1fff5;
+  line-height:1.6;
+}
+
+/* BENEFÍCIOS */
+.beneficios{
+  max-width:1200px;
+  margin:40px auto;
+  padding:0 20px;
+  display:grid;
+  grid-template-columns: 1fr; /* 1 coluna por padrão */
+  gap:20px;
+}
+
+.card{
+  background:#ffffff;
+  padding:30px 20px;
+  border-radius:24px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  text-align:center;
+  animation:fadeUp 1s ease;
+}
+
+.card span{
+  font-size:40px;
+  display:block;
+  margin-bottom:10px;
+}
+
+.card h3{
+  font-size:1.4rem;
+  margin-bottom:10px;
+  color: var(--verde-escuro);
+}
+
+.card p { margin: 0; line-height: 1.5; color: #475569; }
+
+/* SEÇÃO DE AÇÃO */
+.acao{
+  margin:40px 15px;
+  padding:60px 20px;
+  text-align:center;
+  background:linear-gradient(135deg,#065f46,#16a34a);
+  border-radius:var(--radius);
+  color:#ecfff1;
+  box-shadow:var(--shadow);
+}
+
+.acao h2{
+  font-size:1.8rem;
+  margin-bottom:20px;
+}
+
+.acao p{
+  font-size:1.1rem;
+  margin-bottom:35px;
+  line-height:1.6;
+}
+
+.btn{
+  display:inline-block;
+  padding:18px 40px;
+  background:var(--amarelo);
+  color:#064e3b;
+  font-size:1.2rem;
+  font-weight:800;
+  border-radius:50px;
+  text-decoration:none;
+  transition:.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:40px 20px;
+  font-size:14px;
+  color:#475569;
+  line-height: 1.5;
+}
+
+/* MEDIA QUERIES PARA DESKTOP */
+@media(min-width: 768px){
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 30px;
+    padding: 28px 45px;
+  }
+  .hero { margin: 40px; padding: 200px 40px; background-attachment: fixed; }
+  .hero h1 { font-size: 3.8rem; }
+  .hero p { font-size: 1.5rem; }
+  .beneficios {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    margin: 80px auto;
+    gap: 30px;
+  }
+  .acao { margin: 80px 40px; padding: 100px 40px; }
+  .acao h2 { font-size: 3rem; }
+  .card:hover { transform: translateY(-10px); }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>🌳 Eco.Solidario</h2>
+  <nav>
+    <a href="inicio.html">Início</a>
+    <a href="apoio.html">Doações</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Plante Árvores, Plante o Futuro</h1>
+  <p>
+    Cada árvore plantada é um gesto de amor pelo planeta.
+    Juntos podemos proteger a natureza e garantir um amanhã mais verde.
+  </p>
+</section>
+
+<section class="beneficios">
+  <div class="card">
+    <span>🌱</span>
+    <h3>Ar Mais Limpo</h3>
+    <p>Reduz o CO₂ e melhora a qualidade do ar que respiramos.</p>
+  </div>
+  
+  <div class="card">
+    <span>🎯</span>
+    <h3>Nossa Missão</h3>
+    <p>Promover o reflorestamento e a educação ambiental ativa.</p>
+  </div>
+  
+  <div class="card">
+    <span>🌎</span>
+    <h3>Nossa Visão</h3>
+    <p>Um mundo sustentável para as próximas gerações.</p>
+  </div>
+
+  <div class="card">
+    <span>💧</span>
+    <h3>Proteção dos Rios</h3>
+    <p>Preserva nascentes vitais e evita a erosão do solo.</p>
+  </div>
+
+  <div class="card">
+    <span>🐦</span>
+    <h3>Biodiversidade</h3>
+    <p>Cria refúgios seguros para a nossa fauna silvestre.</p>
+  </div>
+
+  <div class="card">
+    <span>🌍</span>
+    <h3>Equilíbrio</h3>
+    <p>Combate o aquecimento global de forma natural.</p>
+  </div>
+</section>
+
+<section class="acao">
+  <h2>Faça parte dessa transformação</h2>
+  <p>
+    Um pequeno gesto hoje pode salvar o planeta amanhã.
+    Junte-se a nós e plante esperança.
+  </p>
+  <a href="apoio.html" class="btn">Apoiar o Plantio 🌱</a>
+</section>
+
+<footer>
+  © Eco.Solidario.com — Plantando hoje, cuidando do amanhã 🌍
+</footer>
+
+</body>
+</html>

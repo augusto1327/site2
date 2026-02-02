@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apoie o Plantio 🌱</title>
+
+  <!-- Fontes -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <style>
+    body{
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("") center / cover no-repeat fixed;
+
+  color: var(--texto);
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x:hidden;
+}
+
+    :root{
+      --verde:#2e7d32;
+      --verde-claro:#a5d6a7;
+      --fundo:#0cf06f93;
+      --texto:#2b2b2b;
+    }
+
+    *{margin:0; padding:0; box-sizing:border-box; font-family:'Poppins', sans-serif;}
+
+    body{
+      background:var(--fundo);
+      color:var(--texto);
+      line-height:1.6;
+    }
+
+    header{
+      color:#fff;
+      padding:70px 20px;
+      text-align:center;
+    }
+
+    header h1{font-size:2.8rem;}
+    header p{max-width:700px; margin:15px auto; font-size:1.1rem;}
+
+    .btn{
+      display:inline-block;
+      margin-top:25px;
+      padding:14px 28px;
+      background:#fff;
+      color:var(--verde);
+      border-radius:30px;
+      text-decoration:none;
+      font-weight:600;
+      transition:0.3s;
+    }
+
+    .btn:hover{background:var(--verde-claro); color:#1b5e20;}
+
+    section{
+      padding:70px 20px;
+      max-width:1100px;
+      margin:auto;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:25px;
+      margin-top:40px;
+    }
+
+    .card{
+      background:#fff;
+      border-radius:16px;
+      padding:30px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.08);
+      text-align:center;
+      transition:0.3s;
+    }
+
+    .card:hover{transform:translateY(-6px);}
+
+    .card span{font-size:2.5rem;}
+    .card h3{margin:15px 0; color:var(--verde);}
+
+    .impacto{
+      background:#e8f5e9;
+      border-radius:20px;
+      padding:50px 20px;
+      text-align:center;
+    }
+
+    .numeros{
+      display:flex;
+      flex-wrap:wrap;
+      justify-content:center;
+      gap:40px;
+      margin-top:30px;
+    }
+
+    .numero h2{font-size:2.2rem; color:var(--verde);}
+
+    form{
+      background:#fff;
+      padding:40px;
+      border-radius:18px;
+      box-shadow:0 10px 25px rgba(0,0,0,0.08);
+      max-width:500px;
+      margin:40px auto 0;
+    }
+
+    form input, form textarea{
+      width:100%;
+      padding:12px;
+      margin-bottom:15px;
+      border-radius:10px;
+      border:1px solid #ccc;
+    }
+
+    form button{
+      width:100%;
+      padding:14px;
+      background:var(--verde);
+      color:#fff;
+      border:none;
+      border-radius:25px;
+      font-size:1rem;
+      cursor:pointer;
+    }
+
+    form button:hover{background:#1b5e20;}
+
+    footer{
+      background:#1b5e20;
+      color:#fff;
+      text-align:center;
+      padding:20px;
+      margin-top:60px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Apoie o Plantio</h1>
+    <p>Juntos podemos reflorestar o planeta, combater as mudanças climáticas e construir um futuro mais verde.</p>
+    <a href="#participar" class="btn">Quero Ajudar 🌳</a>
+  </header>
+
+  <section>
+    <h2 style="text-align:center;">Como você pode apoiar</h2>
+
+    <div class="grid">
+      <div class="card">
+        <span>🌱</span>
+        <h3>Plante Árvores</h3>
+        <p>Participe de ações de plantio em sua cidade ou comunidade.</p>
+      </div>
+
+      <div class="card">
+        <span>💚</span>
+        <h3>Doe</h3>
+        <p>Contribua financeiramente para projetos de reflorestamento.</p>
+      </div>
+
+      <div class="card">
+        <span>🤝</span>
+        <h3>Voluntariado</h3>
+        <p>Ajude em mutirões, eventos ambientais e educação ecológica.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="impacto">
+    <h2>Nosso impacto até agora</h2>
+
+    <div class="numeros">
+      <div class="numero">
+        <h2>12.500+</h2>
+        <p>Árvores plantadas</p>
+      </div>
+      <div class="numero">
+        <h2>3.200</h2>
+        <p>Voluntários</p>
+      </div>
+      <div class="numero">
+        <h2>18</h2>
+        <p>Cidades impactadas</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="participar">
+    <h2 style="text-align:center;">Participe do movimento</h2>
+
+    <form>
+      <input type="text" placeholder="Seu nome" required>
+      <input type="email" placeholder="Seu e-mail" required>
+      <textarea rows="4" placeholder="Como você gostaria de ajudar?"></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 • Apoie o Plantio • Cuidando da Terra 🌍</p>
+  </footer>
+
+</body>
+</html>

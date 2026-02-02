@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Eco.sólidario.com</title>
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+   <style>
+    
+     @import url('https://fonts.googleapis.com/css2?family=Dancing+script:wght@500&fanily+Great=Vibesdisplay=swap');
+     @import url('https://fonts.googleapis.com/css2?family=Bonbon&display=swap');
+
+    header{
+        width: 100%;
+        height: 60vh;
+        display: flex;
+        justify-content: space-between;
+        background-image: url(imagem.9.jpg);
+        background-size: 100% 100%;
+      
+
+
+    }
+    img{
+        width: 30%;
+        margin: 20px;
+
+    }
+    #flor{
+        
+        height: 45vh;
+        width: 28vw;
+
+
+    }
+    #arara{
+     
+        height: 10vh;
+        width: 35vw;
+
+
+
+    }
+    a {
+        margin-left: 10px;
+        
+        background-color: rgb(25, 26, 22);
+        border-radius: 10px;
+        padding: 20px;
+        color: aliceblue;
+        
+    }
+
+    .a1 {
+        margin-top: 50px;
+
+    }
+    /* --- CARROSSEL --- */
+    .carousel {
+        position: relative;
+        width: 100%;
+        max-width: 900px;
+        margin: 24px auto;
+        overflow: hidden;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+        background:#f8f8f8;
+    }
+    .carousel__track {
+        display:flex;
+        transition: transform 0.55s ease;
+        will-change: transform;
+    }
+    .carousel__slide {
+        min-width: 100%;
+        user-select: none;
+        display:flex;
+        align-items:center;
+        justify-content:center;
+    }
+    .carousel__slide img{ width:100%; height:360px; object-fit:cover; display:block; }
+
+    .carousel__btn {
+        position:absolute;
+        top:50%;
+        transform:translateY(-50%);
+        background:rgba(0,0,0,0.45);
+        border:none;
+        color:#fff;
+        width:40px;height:40px;border-radius:50%;
+        display:flex;align-items:center;justify-content:center;
+        cursor:pointer;
+    }
+    .carousel__btn:focus{ outline:3px solid rgba(255,255,255,0.25) }
+    .carousel__btn--prev{ left:12px }
+    .carousel__btn--next{ right:12px }
+
+    .carousel__dots {
+        position:absolute;
+        bottom:12px;
+        left:50%;
+        transform:translateX(-50%);
+        display:flex;
+        gap:8px;
+    }
+    .carousel__dot{
+        width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,0.6);
+        border:0; padding:0; cursor:pointer;
+    }
+    .carousel__dot[aria-pressed="true"]{ background:var(--accent); transform:scale(1.1) }
+
+    /* Responsividade */
+    @media (max-width:720px){
+        header{ flex-direction:column; height:50vh; padding:12px; }
+        #flor, #arara{ width:90%; height:20vh; }
+        .carousel__slide img{ height:220px; }
+    }
+    #p3 {
+        font-family: 'Great Vibes', cursive;
+    }
+
+    #p4 {
+        font-family: 'Great Vibes', cursive;
+        font-family: 900;
+    }
+
+    #p5 {
+        font-family: 'bonbon', cursive;
+    }
+
+    input {
+        display: none;
+    }
+    p{
+        font-size: 2em;
+    }
+   </style>
+</head>
+<body>
+    <header>
+        <div id="flor"></div>
+        <div id="navegação">
+       <div class="lista">
+            <input class="a2" id="titulo-1" type="checkbox">
+            <div class="a1">
+                <label for="titulo-1">
+
+                </label>
+                <a class="conteudo" href="#">Projetos</a>
+                <a class="conteudo" href="#">Doaçães</a>
+                <a class="conteudo" href="#">Cop 29</a>
+                <a class="conteudo" href="#">Plante Arvores</a>
+                
+            </div>
+        </div>
+    </div>
+    <div id="arara"></div>
+    </header>
+    <main>
+        <section>
+            <h1 style=color:rgb(38,116,116);>A educação ambiental e doação comunitaria</h1>
+    <p id="p2">Educação ambiental e
+        doação comunitária são formas
+        poderosas de transformar
+        a sociedade.
+        Ao ensinar sobre
+        o cuidado com a
+        natureza e incentivar
+        a doação de
+        roupas, alimentos
+        e objetos,
+        promovemos a redução
+        do desperdício, a
+        solidariedade e a preservação
+        do planeta.
+        Essas ações fortalecem
+        a
+        comunidade e criam um futuro mais
+        justo
+        e sustentável para todos.</p>
+         <!-- === INÍCIO DO CARROSSEL (colocado no meio do código) === -->
+         <div class="carousel" aria-roledescription="carousel" aria-label="Galeria de imagens sobre a natureza">
+          <div class="carousel__track" id="carousel-track">
+              <div class="carousel__slide" data-index="0">
+                  <img src="natureza.jpg" alt="Paisagem natural 1">
+              </div>
+              <div class="carousel__slide" data-index="1">
+                  <img src="naureza8.jpg" alt="Paisagem natural 2">
+              </div>
+              <div class="carousel__slide" data-index="2">
+                  <img src="natureza9.jpg" alt="Paisagem natural 3">
+              </div>
+          </div>
+          <button class="carousel__btn carousel__btn--prev" id="prevBtn" aria-label="Slide anterior">&larr;</button>
+            <button class="carousel__btn carousel__btn--next" id="nextBtn" aria-label="Próximo slide">&rarr;</button>
+
+            <div class="carousel__dots" id="carousel-dots" role="tablist" aria-label="Controles do carrossel">
+                <button class="carousel__dot" data-slide="0" aria-pressed="true" aria-label="Ir para slide 1"></button>
+                <button class="carousel__dot" data-slide="1" aria-pressed="false" aria-label="Ir para slide 2"></button>
+                <button class="carousel__dot" data-slide="2" aria-pressed="false" aria-label="Ir para slide 3"></button>
+            </div>
+        </div>
+        <!-- === FIM DO CARROSSEL === -->
+
+        <article>
+            <div></div>
+            <div></div>
+            <div></div>
+        </article>
+    </main>
+</body>
+</html>
+
+
+    <h1 style=color:rgb(38,116,116);>5 Atitudes simples de como melhorar o meio ambiente</h1>
+    <p id="p2">Não é mais nenhum segredo que as mudanças climáticas e agressão ao meio ambiente estão entre as ameaças mais graves à humanidade e, se nada for feito, em poucos séculos a Terra como conhecemos pode deixar de existir. Mas não importa o quanto se fale no assunto, pouca gente parece perceber ou compreender o que podem fazer de fato para mudar a situação. Não é preciso muito: atitudes simples no dia a dia podem ajudar a minimizar os danos causados no meio ambiente.</p>
+
+    <h1 style=color:rgb(38,116,116);>Economize energia</h1>
+    <p id="p2">Comece trocando as lâmpadas por modelos eficientes — se cada casa nos Estados Unidos fizesse isso, por exemplo, o país reduziria o mesmo nível de poluição que se tirasse 1 milhão de carros das estradas. Em seguida, preste atenção para não deixar luzes acesas em cômodos que não estão sendo utilizados e desligue o computador durante a noite. Nas tarefas domésticas, busque ser mais eficiente, por exemplo, esperando acumular roupas o suficiente para encher uma máquina antes de lavá-las.</p>
+
+    <h1 style=color:rgb(38,116,116)>Economize papel</h1>
+    <p id="p2">Evite impressões desnecessárias: ingressos (quando há a opção de e-ticket), extratos de banco, via da compra no cartão, contas que podem ser pagas online… Nada disso precisa ser impresso. Ao usar papel para anotações, certifique-se de usá-lo por completo antes de reciclar. E, na hora de dar presentes, experimente reutilizar papéis antigos ou buscar novas formas criativas de embrulhá-los.</p>
+
+   
+    <!-- === SEGUNDO CARROSSEL === -->
+<div class="carousel">
+    <div class="carousel__track" id="carousel-track-2">
+        <div class="carousel__slide"><img src="2natureza.jpg"></div>
+        <div class="carousel__slide"><img src="3natureza.jpg"></div>
+        <div class="carousel__slide"><img src="natureza.5.jpg"></div>
+    </div>
+
+    <button class="carousel__btn carousel__btn--prev" id="prevBtn2">←</button>
+    <button class="carousel__btn carousel__btn--next" id="nextBtn2">→</button>
+
+    <div class="carousel__dots">
+        <button class="carousel__dot"></button>
+        <button class="carousel__dot"></button>
+        <button class="carousel__dot"></button>
+    </div>
+</div>
+
+
+
+    <h1 style=color:rgb(38,116,116)>Desligue a torneira</h1>
+   <p id="p2"> Só de desligar a torneira ao escovar os dentes, por exemplo, é possível economizar 18 litros de água por dia. Experimente fazer o mesmo quando for ensaboar as mãos ou as louças na pia na hora de lavá-las para economizar ainda mais.</p>
+
+    <h1 style=color:rgb(38,116,116)> O consumo de plástico </h1>
+    <p id="p2">Você já deve ter ouvido falar da ilha de plástico no Pacífico. Ela é formada por 4 milhões de toneladas de plástico e tem quase duas vezes o tamanho do estado de São Paulo. Reduzir o consumo de plástico no dia a dia é fundamental para reverter este cenário. Muitas cidades brasileiras já aboliram a sacola plástica no supermercado ou passaram a cobrar por ela para tentar limitar o consumo. Se não for o caso da sua, experimente levar as próprias sacolas ou uma mochila para colocar as compras. Tenha também a própria garrafinha para quando precisar tomar água: cerca de 90% das garrafas de plástico não são recicladas e acabam em aterros. E, se for usar copos plásticos em festas, tente lembrar qual é o seu ou adote a técnica de marcar o nome com uma caneta em vez de jogá-lo no lixo cada vez que for tomar algo.</p>
+      <script>
+    // Carrossel simples: prev/next + dots + keyboard
+    (function(){
+        const track = document.getElementById('carousel-track');
+        const slides = Array.from(track.children);
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const dots = Array.from(document.querySelectorAll('.carousel__dot'));
+        let index = 0;
+        const total = slides.length;
+
+        function update() {
+            const offset = -index * 100;
+            track.style.transform = 'translateX(' + offset + '%)';
+            dots.forEach((d,i) => d.setAttribute('aria-pressed', i===index ? 'true' : 'false'));
+        }
+
+        prevBtn.addEventListener('click', () => {
+            index = (index - 1 + total) % total;
+            update();
+        });
+        nextBtn.addEventListener('click', () => {
+            index = (index + 1) % total;
+            update();
+        });
+
+        dots.forEach(d => {
+            d.addEventListener('click', (e) => {
+                const s = Number(e.currentTarget.dataset.slide);
+                if (!isNaN(s)) { index = s; update(); }
+            });
+        });
+
+        // teclado (setas)
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft') prevBtn.click();
+            if (e.key === 'ArrowRight') nextBtn.click();
+        });
+
+        // opcional: pausa no hover / autoplay (comente se não quiser)
+        let autoplay = true;
+        let timer = null;
+        function startAuto() {
+            if (!autoplay) return;
+            timer = setInterval(()=> { nextBtn.click(); }, 4500);
+        }
+        function stopAuto() { if (timer) clearInterval(timer); timer = null; }
+        document.querySelector('.carousel').addEventListener('mouseenter', stopAuto);
+        document.querySelector('.carousel').addEventListener('mouseleave', startAuto);
+        startAuto();
+
+        // inicializa
+        update();
+    })();
+    </script>
+    <html>
+        
+<head>
+    <style>
+    a:link, a:visited {
+      background-color: white;
+      color: black;
+      border: 2px solid green;
+      padding: 10px 20px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+    }
+    
+    a:hover, a:active {
+      background-color: green;
+      color: white;
+    }
+   
+    </style>
+    </head>
+    <body>
+   
+    </body>
+    </html>
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Como Cuidar do Meio Ambiente — Eco.Solidario.com</title>
+
+  <style>
+    html, body{
+  margin:0;
+  padding:0;
+  min-height:100%;
+}
+
+body{
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+    url("flort.jpg") center / cover no-repeat fixed;
+
+  color: var(--texto);
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x:hidden;
+}
+
+    :root{
+      --verde:#16a34a;
+      --verde-escuro:#065f46;
+      --verde-claro:#dcfce7;
+      --azul:#0ea5e9;
+      --bg:#ecfeff;
+      --card:#ffffff;
+      --texto:#064e3b;
+      --cinza:#475569;
+      --radius:20px;
+      --shadow:0 15px 35px rgba(0,0,0,.12);
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      color:var(--texto);
+      overflow-x:hidden;
+    }
+
+    /* ANIMAÇÃO DE FUNDO */
+    .folhas span{
+      position:fixed;
+      top:-10%;
+      font-size:24px;
+      animation: cair linear infinite;
+      opacity:.8;
+    }
+
+    @keyframes cair{
+      0%{transform:translateY(-10vh) rotate(0deg)}
+      100%{transform:translateY(110vh) rotate(360deg)}
+    }
+
+    .folhas span:nth-child(1){left:10%;animation-duration:12s}
+    .folhas span:nth-child(2){left:30%;animation-duration:15s}
+    .folhas span:nth-child(3){left:50%;animation-duration:18s}
+    .folhas span:nth-child(4){left:70%;animation-duration:14s}
+    .folhas span:nth-child(5){left:90%;animation-duration:20s}
+
+    .container{max-width:1200px;margin:auto;padding:40px;position:relative;z-index:2}
+
+    header{
+      text-align:center;
+      padding:60px 30px;
+      background:linear-gradient(135deg,var(--verde),var(--azul));
+      color:#fff;border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      animation: surgir 1.5s ease
+    }
+
+    @keyframes surgir{
+      from{opacity:0;transform:translateY(40px)}
+      to{opacity:1;transform:translateY(0)}
+    }
+
+    header h1{font-size:48px;margin-bottom:12px}
+    header p{font-size:22px;max-width:900px;margin:auto}
+
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+      gap:30px;margin-top:60px
+    }
+
+    .card{
+      background:var(--card);
+      padding:30px;border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      transition:.4s;
+      animation: flutuar 6s ease-in-out infinite;
+    }
+
+    @keyframes flutuar{
+      0%,100%{transform:translateY(0)}
+      50%{transform:translateY(-10px)}
+    }
+
+    .card:hover{
+      transform:scale(1.05);
+      background:linear-gradient(180deg,#ffffff,var(--verde-claro));
+    }
+
+    .card h2{font-size:28px;color:var(--verde-escuro)}
+    .card p{font-size:18px;color:var(--cinza);line-height:1.7}
+
+    .impacto{
+      margin-top:70px;padding:50px;text-align:center;
+      background:linear-gradient(135deg,#dcfce7,#ecfeff);
+      border-radius:var(--radius);box-shadow:var(--shadow);
+      animation: surgir 2s ease
+    }
+
+    .impacto h2{font-size:36px;color:#14532d}
+    .impacto p{font-size:20px;color:var(--cinza)}
+
+    .btn{
+      display:inline-block;margin-top:20px;
+      padding:16px 28px;
+      font-size:20px;font-weight:800;
+      color:#fff;text-decoration:none;
+      background:linear-gradient(135deg,var(--verde),var(--azul));
+      border-radius:14px;
+      box-shadow:var(--shadow);
+      transition:.3s
+    }
+
+    .btn:hover{transform:scale(1.1)}
+
+    footer{
+      margin-top:70px;text-align:center;
+      font-size:16px;color:var(--cinza)
+    }
+
+    @media(max-width:600px){
+      header h1{font-size:36px}
+    }
+  </style>
+</head>
+<body>
+
+<!-- FOLHAS ANIMADAS -->
+<div class="folhas">
+  <span>🍃</span>
+  <span>🍀</span>
+  <span>🌿</span>
+  <span>🍃</span>
+  <span>🍀</span>
+</div>
+
+<div class="container">
+
+  <header>
+    <h1>🌍 Como Cuidar do Meio Ambiente</h1>
+    <p>
+      Pequenas atitudes no dia a dia podem gerar grandes mudanças para o planeta.
+      Juntos, podemos construir um futuro mais verde e sustentável.
+    </p>
+  </header>
+
+  <section class="cards">
+
+    <div class="card">
+      <h2>♻️ Reduza, Reutilize, Recicle</h2>
+      <p>
+        Evite desperdícios, reutilize materiais sempre que possível e faça a separação correta do lixo.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>💧 Economize Água</h2>
+      <p>
+        Feche a torneira, reduza o tempo no banho e reaproveite água sempre que puder.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>⚡ Economize Energia</h2>
+      <p>
+        Apague as luzes, use lâmpadas LED e prefira fontes de energia renováveis.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>🌱 Preserve a Natureza</h2>
+      <p>
+        Plante árvores, cuide das áreas verdes e respeite os animais e seus habitats.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>🚲 Transporte Sustentável</h2>
+      <p>
+        Caminhe, use bicicleta ou transporte público sempre que possível.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>🤝 Consumo Consciente</h2>
+      <p>
+        Prefira produtos sustentáveis e empresas comprometidas com o meio ambiente.
+      </p>
+    </div>
+
+  </section>
+
+  <section class="impacto">
+    <h2>🌎 Seu impacto faz a diferença</h2>
+    <p>
+      Quando cuidamos do meio ambiente, cuidamos da vida.
+      Faça parte dessa transformação hoje mesmo.
+    </p>
+    <a href="apoio.html" class="btn">Apoiar essa causa 💚</a>
+  </section>
+
+  <footer>
+    © Eco.Solidario.com — Juntos por um planeta mais vivo 🌱
+  </footer>
+
+</div>
+</body>
+</html>
